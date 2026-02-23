@@ -37,4 +37,4 @@ Employee Ervin Howell is done with tasks(8/20):
 ```
 
 ## API Used
-* [JSONPlaceholder](https://jsonplaceholder.typicode.com) - Free fake REST API
+* [JSONPlaceholder](https://jsonplaceholder.typicode.com)  Free fake REST API
